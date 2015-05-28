@@ -1,5 +1,3 @@
-# Dragonfly Wiki
-
 This Wiki and github project is the top level for the following subprojects:
 
 * [Dragonfly FCB (Flight Control Board)](https://github.com/afconsult-south/dragonfly-fcb)
