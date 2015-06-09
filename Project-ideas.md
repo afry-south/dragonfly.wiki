@@ -19,3 +19,8 @@ Here some suitable development ideas for the project are listed for people looki
 
 ### Embedded
 * Linux board / Flight Managament System
+* RFID
+* Bluetooth
+* WiFi (breakout WiFi board already mounted on Dragonfly)
+* GPS (breakout GPS board already mounted on Dragonfly)
+* Video streaming
