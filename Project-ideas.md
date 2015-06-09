@@ -10,6 +10,7 @@ Here some suitable development ideas for the project are listed for people looki
 * Motors
 * Custom boards
 * Sensors
+* Transmitter and receiver (RF)
 
 ### IT
 * Apps
