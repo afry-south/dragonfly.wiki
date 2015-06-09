@@ -24,3 +24,4 @@ Here some suitable development ideas for the project are listed for people looki
 * WiFi (breakout WiFi board already mounted on Dragonfly)
 * GPS (breakout GPS board already mounted on Dragonfly)
 * Video streaming
+* Modem - connect it to the IoT!
