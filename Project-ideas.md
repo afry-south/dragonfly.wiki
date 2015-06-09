@@ -1,4 +1,4 @@
-Here some suitable development ideas for the project are listed for people looking to get involved in the project.
+Here some suitable development topics and ideas for the project are listed for people looking to get involved in the project.
 
 ### Camera
 * Transmit images
