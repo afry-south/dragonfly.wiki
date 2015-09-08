@@ -26,3 +26,7 @@ Here some suitable development topics and ideas for the project are listed for p
 * GPS (breakout GPS board already mounted on Dragonfly)
 * Video streaming
 * Modem - connect it to the IoT!
+
+### Other
+* Risk analysis
+* Analysis of IT security - is the system hackable? Can the radio signal(s) be intercepted and hijacked?
