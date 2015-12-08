@@ -15,5 +15,6 @@ This github project will then contain code and documentation for:
 
 ## Project definition
 
-|  | |
-|  | |
+Definition | Meaning
+-----------|--------
+Use Case   | A use case is a series of related interactions between a user (or more generally, an “actor”) and a system that enables the user to achieve a goal.
