@@ -12,3 +12,8 @@ This github project will then contain code and documentation for:
 * ***global*** entities
  * For instance header files that are needed by _all_ subprojects
  * Systemwide architecture documents.
+
+## Project definition
+
+|  | |
+|  | |
