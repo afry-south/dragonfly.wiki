@@ -18,3 +18,4 @@ This github project will then contain code and documentation for:
 Definition | Meaning
 -----------|--------
 Use Case   | A use case is a series of related interactions between a user (or more generally, an “actor”) and a system that enables the user to achieve a goal.
+Scenario   | A sequence of actions that illustrates behavior. A scenario may be used to illustrate an interaction or the execution of a use case instance.
