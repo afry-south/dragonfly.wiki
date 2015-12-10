@@ -11,9 +11,9 @@ When the product requirement have been idenfied and created, then __software req
 The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members. All requirements listed i the backlog must be handled and executed by an agile team. An SRS item may be in the following states:
 * __To be analyzed__. This is the initial states, all added requirements must be set to this state.
 * __Analyzing__. The team analyzes the requirements from sprint point of view, outcome of this activity is: 
-1. User story document with a reference number. The story to sprint.
-2. Test specification document, listing all the tests and test cases needed for this story.
-3. Implementation design document. Describing the software design and interactions to enable this functionality.
+** User story document with a reference number. The story to sprint.
+** Test specification document, listing all the tests and test cases needed for this story.
+** Implementation design document. Describing the software design and interactions to enable this functionality.
 * __Analyzed__. When the above is done, then the team set this item to analyzed.
 * __Ready to sprint__ is set by the project members/board when it is ready to be sprinted.
 * __Sprinting__. Marks an ongoing activity.
