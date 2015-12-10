@@ -8,7 +8,7 @@ Based on the use case scenarios at set of __product requirements__ are created a
 
 When the product requirement have been identified and created, then __software requirements__ are created to meet the product requirements demands. Software requirements are done at system and sub-system level. The system is the whole Dragonly system with all its components and the sub-system is tied to the use case e.g. safety scenario creates the safety sub-system. All software requirements are described [here](https://github.com/afconsult-south/dragonfly/blob/master/doc/DragonflySystemSoftwareDesign.tex).
 
-The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members. The latest version backlog file can found [here](). All requirements listed i the backlog must be handled and executed by an agile team. An SRS item may be in the following states:
+The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members. The latest version backlog file can found [here](https://github.com/afconsult-south/dragonfly/blob/master/doc/DragonflyBackLog.xlsx). All requirements listed i the backlog must be handled and executed by an agile team. An SRS item may be in the following states:
 * __To be analyzed__. This is the initial state, all added requirements must be set to this state.
 * __Analyzing__. The team analyzes the requirements from sprint point of view, outcome of this activity is: 
     * User story document with a reference number. The story to sprint.
