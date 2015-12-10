@@ -8,6 +8,19 @@ Based on the the use case scenarios at set of __product requirements__ are creat
 
 When the product requirement have been idenfied and created, then __software requirements__ are created to meet the product requirements demands. Software requirements are done at system and sub-system level. The system is the whole Dragonly system with all its componenets and the sub-system is tied to the use case e.g. safety scenario creates the safety sub-system. All software requiremenst are described [here](https://github.com/afconsult-south/dragonfly/blob/master/doc/DragonflySystemSoftwareDesign.tex).
 
-The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members.   
-
-All the software requirements are then listed and inserted in t
+The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members. All requirements listed i the backlog must be handled and executed by an agile team. An SRS item may be in the following states:
+* __To be analyzed__. This is the initial states, all added requirements must be set to this state.
+* __Analyzing__. The team analyzes the requirements from sprint point of view, outcome of this activity is: 
+1. User story document with a reference number. The story to sprint.
+2. Test specification document, listing all the tests and test cases needed for this story.
+3. Implementation design document. Describing the software design and interactions to enable this functionality.
+* __Analyzed__. When the above is done, then the team set this item to analyzed.
+* __Ready to sprint__ is set by the project members/board when it is ready to be sprinted.
+* __Sprinting__. Marks an ongoing activity.
+* __Done__. The definition of done is set by the team, but it must at least have the following points met:
+1. Well formatted and code.
+2. Warning and error free code.
+2. Tested code.
+3. Coverage of code.
+4. SDD of implementations.
+The team might add some more to the definition of "done".  
