@@ -24,4 +24,5 @@ The software requirements are then added by priority to a __backlog file__ that 
     * Test results of the specification.
     * Coverage of code.
     * SDD (Software Design Description) of implementations.
+
 The team might add some more to the definition of "done".  
