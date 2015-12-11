@@ -11,7 +11,7 @@ When the product requirement have been identified and created, then __software r
 The software requirements are then added by priority to a __backlog file__ that contains all the requirements. The priority is then set by the project board and/or project members. The latest version backlog file can found [here](https://github.com/afconsult-south/dragonfly/blob/master/doc/DragonflyBackLog.xlsx). All requirements listed i the backlog must be handled and executed by an agile team. An SRS item may be in the following states:
 * __To be analyzed__. This is the initial state, all added requirements must be set to this state.
 * __Analyzing__. The team analyzes the requirements from sprint point of view, outcome of this activity is: 
-    * User story document with a reference number. The story to sprint.
+    * User story document with a reference number. The story to sprint. Template of user story can be found [here]().
     * Test specification document, listing all the tests and test cases needed for this story.
     * Implementation design document. Describing the software design and interactions to enable this functionality.
 * __Analyzed__. When the above is done, then the team set this item to analyzed.
