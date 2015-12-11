@@ -21,6 +21,7 @@ The software requirements are then added by priority to a __backlog file__ that 
     * Well formatted and code.
     * Warning and error free code.
     * Tested code.
+    * Test results of the specification.
     * Coverage of code.
-    * SDD of implementations.
+    * SDD (Software Design Description) of implementations.
 The team might add some more to the definition of "done".  
