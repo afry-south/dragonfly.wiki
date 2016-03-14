@@ -1,7 +1,7 @@
 This Wiki and github project is the top level for the following subprojects:
 
 * [Dragonfly FCB (Flight Control Board)](https://github.com/afconsult-south/dragonfly-fcb)
-* Dragonfly FMS (Flight Management System) - to be created
+* [Dragonfly FMS (Flight Management System)](https://github.com/afconsult-south/dragonfly-fms)
 * Dragonfly Android App - to be created
 * Dragonfly PC App - to be created
 
