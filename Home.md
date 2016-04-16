@@ -3,11 +3,11 @@ Dragonfly is an internal competence enhancement project for ÅF employees. The g
 
 ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contributions from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
-# About this repository
-
 Visit the ÅF website at [www.afconsult.com](http://www.afconsult.com/)
 
 ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)
+
+# About this repository
 
 This Wiki and github project is the top level for the following subprojects:
 
