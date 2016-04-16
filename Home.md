@@ -1,4 +1,6 @@
 # Welcome
+Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology from various engineering fields in order to construct a complete and highly advanced quadrotor UAV system. 
+
 ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contributions from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
 # About this repository
